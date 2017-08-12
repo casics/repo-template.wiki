@@ -1,4 +1,4 @@
-This repository (github.com/casics/repo-template) is a template for creating new repositories on GitHub. The basic process for using this template is:
+This repository ([repo-template](https://github.com/casics/repo-template)) is a template for creating new repositories on GitHub. The basic process for using this template is:
 
     git clone git@github.com:casics/repo-template.git NEW_REPO_NAME
     cd NEW_REPO_NAME
